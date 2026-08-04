@@ -39,6 +39,7 @@
         <div class="nav-menu__inner">
           <ul class="nav-menu__links">
             <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
             <li><a href="#como-funciona">Cómo funciona</a></li>
             <li><a href="#tarifas">Tarifas</a></li>
             <li><a href="#faq">Preguntas</a></li>
@@ -63,38 +64,55 @@
     <!-- ===== HERO ===== -->
     <section class="hero" id="hero">
       <div class="container hero__inner">
-        <div>
-          <span class="hero__eyebrow"><span class="dot"></span> Envíos y pasajes a Cuba</span>
-          <h1 class="hero__title">Tu familia en Cuba, <em>más cerca</em></h1>
-          <p class="hero__subtitle">
-            Envía paquetes con entregas exprés en 24–72 horas y reserva pasajes aéreos a los
-            principales destinos de Cuba — todo con la confianza de tratar directo con nosotros
-            por WhatsApp.
+        <div class="hero__content">
+          <span class="hero__badge fade-in delay-1">
+            <span class="hero__badge-dot"></span>
+            Conexión directa · Miami ⇄ Cuba
+            <span class="hero__badge-dot"></span>
+          </span>
+
+          <h1 class="hero__title fade-in delay-2">
+            <span class="hero__title-line">Conectando</span>
+            <span class="hero__title-highlight">
+              Cuba con el mundo
+              <span class="hero__title-underline" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <p class="hero__subtitle fade-in delay-3">
+            Enviamos paquetes exprés y vendemos pasajes aéreos que acercan a miles de familias
+            cubanas a quienes más quieren, sin importar la distancia.
+            <span class="hero__subtitle-muted">Trato directo por WhatsApp — sin intermediarios ni letras pequeñas.</span>
           </p>
-          <div class="hero__actions">
+
+          <div class="hero__actions fade-in delay-4">
             <a
-              class="btn btn-primary btn-primary--lg"
+              class="btn hero__btn hero__btn--primary"
               href="https://wa.me/17866241152?text=Hola%20Boned%20Travel%2C%20quiero%20informaci%C3%B3n%20sobre%20env%C3%ADos%20y%20pasajes%20a%20Cuba."
               target="_blank"
               rel="noopener"
             >
               Escríbenos por WhatsApp
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" /></svg>
             </a>
-            <a class="btn btn-secondary" href="#servicios">Ver servicios</a>
+            <a class="btn hero__btn hero__btn--secondary" href="#servicios">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
+              Ver servicios
+            </a>
           </div>
-          <div class="hero__trust">
-            <div><strong>24–72h</strong>Entrega exprés en Cuba</div>
-            <div><strong>$359</strong>Pasaje ida y regreso desde</div>
-            <div><strong>590+</strong>Familias que confían en nosotros</div>
+
+          <div class="hero__trust fade-in delay-5">
+            <div><strong>24–72h</strong><span>Entrega exprés</span></div>
+            <div class="hero__trust-sep"></div>
+            <div><strong>$359</strong><span>Pasaje desde</span></div>
+            <div class="hero__trust-sep"></div>
+            <div><strong>590+</strong><span>Familias confían</span></div>
           </div>
         </div>
 
-        <div class="hero__visual">
-          <img src="assets/images/hero/hero-placeholder.svg" alt="Ruta de envíos Miami-Cuba" />
-          <div class="hero__visual-badge">
-            <strong>✓</strong>
-            <span>Seguimiento cercano de cada envío, de puerta a puerta.</span>
-          </div>
+        <div class="hero__visual fade-in delay-3">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <canvas id="hero-globe" class="hero__globe-canvas" aria-hidden="true"></canvas>
         </div>
       </div>
     </section>
@@ -173,41 +191,217 @@
       </div>
     </section>
 
-    <!-- ===== CÓMO FUNCIONA ===== -->
-    <section class="section section--alt" id="como-funciona">
+    <!-- ===== OFERTAS DESTACADAS ===== -->
+    <section class="section section--alt" id="ofertas">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Proceso simple</span>
-          <h2 class="section-title">Cómo funciona</h2>
+          <span class="section-eyebrow">Ofertas</span>
+          <h2 class="section-title">Promociones activas</h2>
+          <p class="section-subtitle" style="margin-left:auto;margin-right:auto;">
+            Envíos, sorpresas para tus seres queridos y pasajes en oferta — todo coordinado directo por WhatsApp.
+          </p>
         </div>
 
-        <div class="steps-grid">
-          <div class="step">
-            <div class="step__number">1</div>
-            <h3>Escríbenos</h3>
-            <p>Nos contactas por WhatsApp y nos cuentas qué necesitas enviar o a dónde quieres volar.</p>
+        <!-- PLACEHOLDER: reemplazar las imágenes de assets/images/ofertas/ con fotos reales del cliente.
+             Mientras tanto se puede generar una imagen provisional con IA para cada tarjeta (ver prompts sugeridos). -->
+        <div class="offers-grid">
+          <!-- Oferta 1: Envío de paquetes -->
+          <article class="offer-card" data-offer-card tabindex="0">
+            <img
+              class="offer-card__image"
+              src="assets/images/ofertas/envio-paquetes.jpg"
+              alt="Envío de paquetes a Cuba"
+              onerror="this.style.display='none'"
+            />
+            <div class="offer-card__reveal">
+              <span class="offer-card__badge">Envíos</span>
+              <h3>Envío de paquetes</h3>
+              <p class="offer-card__price">Desde $1.99 x libra</p>
+              <ul class="service-card__list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Aéreo: 10–15 días · $2.99 x libra
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Marítimo: 25–30 días · $1.99 x libra
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Todo hasta la puerta de su casa
+                </li>
+              </ul>
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/17866241152?text=Hola%20Boned%20Travel%2C%20quiero%20cotizar%20un%20env%C3%ADo%20de%20paquete%20a%20Cuba."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar este envío
+              </a>
+            </div>
+          </article>
+
+          <!-- Oferta 2: Sorpresas de cumpleaños -->
+          <article class="offer-card" data-offer-card tabindex="0">
+            <img
+              class="offer-card__image"
+              src="assets/images/ofertas/sorpresas-cumpleanos.jpg"
+              alt="Sorpresas de cumpleaños en Cuba"
+              onerror="this.style.display='none'"
+            />
+            <div class="offer-card__reveal">
+              <span class="offer-card__badge">Sorpresas</span>
+              <h3>Sorpresas de cumpleaños</h3>
+              <p class="offer-card__price">Cotización personalizada</p>
+              <ul class="service-card__list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Pastel, globos y decoración coordinados en Cuba
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Mascotas y animación para niños, si lo deseas
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Fotos y video del momento para que lo vivas
+                </li>
+              </ul>
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/17866241152?text=Hola%20Boned%20Travel%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20sorpresas%20de%20cumplea%C3%B1os%20para%20Cuba."
+                target="_blank"
+                rel="noopener"
+              >
+                Pedir una sorpresa
+              </a>
+            </div>
+          </article>
+
+          <!-- Oferta 3: Pasaje a Cuba en promoción -->
+          <article class="offer-card" data-offer-card tabindex="0">
+            <img
+              class="offer-card__image"
+              src="assets/images/ofertas/pasaje-cuba.jpg"
+              alt="Pasaje a Cuba en oferta"
+              onerror="this.style.display='none'"
+            />
+            <div class="offer-card__reveal">
+              <span class="offer-card__badge">Promo · Vuelos</span>
+              <h3>Pasaje a Cuba</h3>
+              <p class="offer-card__price">$359 ida y regreso</p>
+              <ul class="service-card__list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Habana · Santa Clara · Holguín
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  35 lb de carry-on gratis
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  Cupos limitados por fecha
+                </li>
+              </ul>
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/17866241152?text=Hola%20Boned%20Travel%2C%20quiero%20reservar%20el%20pasaje%20a%20Cuba%20de%20%24359."
+                target="_blank"
+                rel="noopener"
+              >
+                Reservar este pasaje
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CÓMO FUNCIONA ===== -->
+    <!-- Mejora progresiva: por defecto (sin JS o con "reduce motion") esta sección se ve como
+         un bloque estático normal. Si carga GSAP + ScrollTrigger (js/cinematic-how-it-works.js),
+         la sección se fija en pantalla y la tarjeta/celular/pasos se animan con el scroll. -->
+    <section class="cinematic" id="como-funciona" data-cinematic>
+      <div class="cinematic__grain" aria-hidden="true"></div>
+      <div class="cinematic__grid" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="cinematic__intro">
+          <span class="section-eyebrow" style="color:var(--bt-gold-light);">Proceso simple</span>
+          <h2 class="cinematic__intro-title">
+            <span class="cinematic__intro-line">Así de fácil es</span>
+            <span class="cinematic__intro-highlight">enviar y volar con nosotros</span>
+          </h2>
+        </div>
+
+        <div class="cinematic__stage">
+          <div class="cinematic__card">
+            <div class="cinematic__sheen" aria-hidden="true"></div>
+            <div class="cinematic__card-inner">
+              <div class="cinematic__brand">Boned<br />Travel</div>
+
+              <div class="cinematic__phone-wrap">
+                <div class="phone">
+                  <div class="phone__notch" aria-hidden="true"></div>
+                  <div class="phone__screen">
+                    <div class="phone__header">
+                      <span>Boned Travel</span>
+                      <span class="phone__status">● en línea</span>
+                    </div>
+                    <div class="phone__chat">
+                      <div class="phone__bubble phone__bubble--in">Hola, quiero enviar un paquete a Cuba</div>
+                      <div class="phone__bubble phone__bubble--out">Perfecto, te confirmamos tarifa y tiempo de entrega</div>
+                      <div class="phone__bubble phone__bubble--in">Coordinamos el pago y la recolección</div>
+                      <div class="phone__bubble phone__bubble--out">¡Listo! Tu paquete llega en 24–72h 🎉</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cinematic__badge cinematic__badge--a">
+                  <span class="cinematic__badge-icon" aria-hidden="true">⏱</span>
+                  <div><strong>24–72h</strong><span>Entrega exprés</span></div>
+                </div>
+                <div class="cinematic__badge cinematic__badge--b">
+                  <span class="cinematic__badge-icon" aria-hidden="true">✈</span>
+                  <div><strong>$359</strong><span>Pasaje desde</span></div>
+                </div>
+              </div>
+
+              <div class="cinematic__steps">
+                <h3>Cuatro pasos, sin complicaciones</h3>
+                <ol>
+                  <li><span>1</span>Nos escribes por WhatsApp</li>
+                  <li><span>2</span>Te confirmamos la cotización</li>
+                  <li><span>3</span>Coordinamos pago y recolección</li>
+                  <li><span>4</span>Tu paquete llega o tu vuelo queda listo</li>
+                </ol>
+              </div>
+            </div>
           </div>
-          <div class="step">
-            <div class="step__number">2</div>
-            <h3>Cotización</h3>
-            <p>Te confirmamos tarifa, tiempos de entrega o fechas de vuelo disponibles.</p>
-          </div>
-          <div class="step">
-            <div class="step__number">3</div>
-            <h3>Preparación</h3>
-            <p>Coordinamos el pago y, si es un envío, la recolección o entrega del paquete.</p>
-          </div>
-          <div class="step">
-            <div class="step__number">4</div>
-            <h3>Entrega o vuelo</h3>
-            <p>Tu paquete llega a Cuba en 24–72h, o tu pasaje queda confirmado y listo.</p>
+        </div>
+
+        <div class="cinematic__cta">
+          <h2>¿Listo para empezar?</h2>
+          <p>Escríbenos ahora y te respondemos en minutos por WhatsApp.</p>
+          <div class="cinematic__cta-actions">
+            <a
+              class="btn-tactile btn-tactile--primary"
+              href="https://wa.me/17866241152?text=Hola%20Boned%20Travel%2C%20quiero%20informaci%C3%B3n."
+              target="_blank"
+              rel="noopener"
+            >
+              Escribir por WhatsApp
+            </a>
+            <a class="btn-tactile btn-tactile--dark" href="tel:+17866241152">Llamar ahora</a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===== TARIFAS ===== -->
-    <section class="section" id="tarifas">
+    <section class="section section--alt" id="tarifas">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">Tarifas</span>
@@ -243,7 +437,7 @@
     </section>
 
     <!-- ===== FASE 2: PREVIEW DE AUTOMATIZACIÓN (conceptual, sin funcionalidad real aún) ===== -->
-    <section class="section section--alt">
+    <section class="section">
       <div class="container">
         <div class="phase2">
           <span class="phase2__badge">Próximamente · Fase 2</span>
@@ -269,7 +463,7 @@
     </section>
 
     <!-- ===== TESTIMONIOS ===== -->
-    <section class="section" id="testimonios">
+    <section class="section section--alt" id="testimonios">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">Confianza</span>
@@ -325,7 +519,7 @@
     </section>
 
     <!-- ===== FAQ ===== -->
-    <section class="section section--alt" id="faq">
+    <section class="section" id="faq">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">Preguntas frecuentes</span>
@@ -389,7 +583,7 @@
     </section>
 
     <!-- ===== CONTACTO ===== -->
-    <section class="section" id="contacto">
+    <section class="section section--alt" id="contacto">
       <div class="container">
         <div class="contact">
           <h2>Hablemos por WhatsApp</h2>
@@ -457,6 +651,7 @@
 
         <ul class="footer__links">
           <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#ofertas">Ofertas</a></li>
           <li><a href="#como-funciona">Cómo funciona</a></li>
           <li><a href="#tarifas">Tarifas</a></li>
           <li><a href="#faq">Preguntas</a></li>
@@ -474,7 +669,16 @@
   <script src="js/nav.js"></script>
   <script src="js/faq-accordion.js"></script>
   <script src="js/whatsapp-widget.js"></script>
+  <script src="js/offer-cards.js"></script>
   <script src="js/main.js"></script>
+  <!-- Build clásico (no ES module) a propósito: los <script type="module"> tienen problemas
+       de seguridad conocidos al abrir la página como file:// (bloqueo CORS y errores de
+       "unsafe frame load" en recargas). Un <script> normal no tiene esas restricciones. -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="js/hero-globe.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/cinematic-how-it-works.js"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
