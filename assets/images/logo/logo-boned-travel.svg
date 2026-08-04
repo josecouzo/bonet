@@ -1,0 +1,7 @@
+<!-- PLACEHOLDER: monograma provisional mientras se recibe el logo real del cliente (círculo negro + "BT" dorado, según su Instagram). Reemplazar este archivo sin tocar el HTML/CSS que lo referencia. -->
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boned Travel">
+  <circle cx="40" cy="40" r="39" fill="#14110F" stroke="#B8933E" stroke-width="1.5" />
+  <circle cx="40" cy="40" r="33" fill="none" stroke="#B8933E" stroke-width="0.75" opacity="0.5" />
+  <path d="M18 30 Q28 20 40 24 Q52 20 62 30" fill="none" stroke="#E4C874" stroke-width="1" opacity="0.55" />
+  <text x="40" y="49" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="24" font-weight="700" fill="#E4C874">BT</text>
+</svg>
